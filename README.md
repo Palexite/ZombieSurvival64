@@ -59,6 +59,8 @@ Another reason is that I wanted a game I could play with my colleagues since we 
 
 - Save Data that follows N64 controller paks, allowing you to bring your skills, saved points, remort levels, and username to other people's consoles and compete against them for high scores.
 
+- Easy modding that allows the creation of items, zombie classes, player models, and maps without changing a single line of code.
+
 ## Specs
 - 64MB cartridge
 - 8MB of RAM (Requires memory expansion)
@@ -74,7 +76,6 @@ Another reason is that I wanted a game I could play with my colleagues since we 
 Rule of thumb is to not be an asshole with it or monetize it in unspecified ways according to the license without author permission. It's a short read, so please read it.
 
 - Cartridges of this game may be sold on Ebay. Estimated price is around 35 USD at the moment to cover manufacturing expense & tax (internal hardware and plastic shelling).
-This is a non-profit and will be adjusted to accomodate price fluctuation.
 
 - This project is an unofficial third-party title with no affiliation with Nintendo or FacePunch Studios. 
 
@@ -87,6 +88,6 @@ This is a non-profit and will be adjusted to accomodate price fluctuation.
 - AI can never be used for anything seen or felt, including but not limited to models, materials, sounds, music, map design, game-end programming, UI, voice acting.
 - AI is not used for ideas regarding anything seen or felt.
 
-That being said, this is how this project uses AI and how it will going forward. It also applies to contributions and third-party mods to said project. Feel free to question.
+That being said, this is how this project uses AI and how it will going forward. Third party mods and other external additions can do what they want at the moment.
 
 
