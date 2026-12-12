@@ -29,7 +29,7 @@ When you die, you turn into a zombie to take revenge against your teammates that
 The gamemode started development in november of 2006, officially discontinued support by its creator in 2018. Millions of players stop by thousands have helped develop, with hundreds still playing today.
 It sometimes featured player counts of 50-120 players in one server, creating one action-packed comeradic adventure.
 
-The gamemode is still running today, with servers running 100 players in total.
+The gamemode is still running today, with servers running around a hundred players in total.
 
 ## About
 One reason I am making this is because I had loved the Garry's Mod Zombie Survival community since 2021 and have always wished to have some kind of standalone creation in regard to it, even if it's not official.
