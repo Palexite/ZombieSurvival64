@@ -18,16 +18,18 @@ Copyrights go to William Moodhe, creator and founder of the actual Garry's Mod g
 ## N64 credits
 - Peter "Palexite" Panagopoulos - Lead Programmer, Artist
 - Johnny Moe - Level Designer
-- HailToDodongo - Engine founder, bug fixes
+- HailToDodongo - Engine founder, bug fixes, feature additions
 
-## The Game
+## The Game & History
 Garry's Mod Zombie Survival is a gamemode of teamwork. Humans have to defend up to 3 sigils from a swarm of zombies for 6 waves using the environment around them to their advantage.
 Every wave there is a break, where humans have a brief time to bring furniture, tear apart doors, and nail them to create their own improvised barricades.
 
 When you die, you turn into a zombie to take revenge against your teammates that failed you, potentially redeeming yourself after killing 3 to 4 people.
 
-The gamemode started development in november of 2006 and released early 2007. Millions of players stop by, thousands have helped develop, with hundreds still playing today.
-It often features player counts of 50-120 players in one server, creating one action-packed comeradic adventure.
+The gamemode started development in november of 2006, officially discontinued support by its creator in 2018. Millions of players stop by thousands have helped develop, with hundreds still playing today.
+It sometimes featured player counts of 50-120 players in one server, creating one action-packed comeradic adventure.
+
+The gamemode is still running today, with servers running 100 players in total.
 
 ## About
 One reason I am making this is because I had loved the Garry's Mod Zombie Survival community since 2021 and have always wished to have some kind of standalone creation in regard to it, even if it's not official.
