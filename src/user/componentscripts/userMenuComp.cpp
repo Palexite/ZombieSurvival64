@@ -108,8 +108,6 @@ namespace P64::Script::C68F5512B2D72F6C
 
           std::vector<std::string> choices = {"RETURN", "RETRY"};
 
-          const uint16_t objectId = obj.id;
-
 
 
           auto dumbyCallback = [](int choice)  {

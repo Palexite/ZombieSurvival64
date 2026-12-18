@@ -40,7 +40,7 @@ namespace P64::Script::CDABF08077359657
     int currentCredit = 2;
     float nextScenario = 4;
     float ScenarioDelta = 0;
-    float camSpinSpeed = 0.32;
+    float camSpinSpeed = 0.64;
         float camLerpTime = 4;
     float camLerpDelta = 1;
     int shouldLerp = 0;
@@ -63,7 +63,6 @@ namespace P64::Script::CDABF08077359657
   {
           //fm_vec3_t Axis = fm_vec3_t({0, 1, 0});
         // fm_quat_t newRot = fm_quat_t({obj.rot.x, obj.rot.y, obj.rot.z, obj.rot.w});
-          Comp::Camera *cam = data->Camera.get()->getComponent<Comp::Camera>();
 
 
           //Make the camera orbit around the focused object.

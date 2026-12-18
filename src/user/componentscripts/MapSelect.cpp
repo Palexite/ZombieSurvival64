@@ -84,7 +84,7 @@ namespace P64::Script::CE723306229A98AC
     }
 
     if(presButtons.a) {
-      User::mapSelected = data->selectedMap;
+      User::mapSelected = data::maps::mapsDefined[data->selectedMap];
       data->isFading = 1;
     }
 
@@ -116,9 +116,7 @@ namespace P64::Script::CE723306229A98AC
       rdpq_blitparms_s statsParm = {};
     statsParm.scale_x = 480;
     statsParm.scale_y = 120;
-
-      rdpq_textparms_t titleParms = {};
-      titleParms.height = 100;
+    
     rdpq_set_prim_color(RGBA32(0, 64, 128, 128));
 
     // Create backdrops

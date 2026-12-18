@@ -109,8 +109,7 @@ AudioManager::play2D("sfx/ui/hover1.wav64"_asset);
           blitParm.scale_x = 2;
 
 
-      rdpq_textparms_t titleParms = {};
-      titleParms.height = 100;
+
       for(int i = 0; i < 4; i++) {
 
         if(i == data->selected) {
