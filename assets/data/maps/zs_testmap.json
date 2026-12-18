@@ -1,0 +1,13 @@
+{
+"name": "Test Map",
+"desc": "Just a test.",
+"creator": "Palexite",
+"importer": "Palexite",
+"date": "Since the Big Bang",
+"icon": "tex/icons/maps/zs_abandonmall.sprite",
+"difficulty": 1,
+"size": 1,
+"scene": 3,
+"category": "normal",
+"navgraph": "zs_testmap.json"
+}
