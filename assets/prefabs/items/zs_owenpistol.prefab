@@ -1,0 +1,73 @@
+{
+  "obj": {
+    "children": [],
+    "components": [
+      {
+        "data": {
+          "culling": false,
+          "layerIdx": 758828833,
+          "material": {
+            "depth": 0,
+            "env": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fresnel": 0,
+            "fresnelColor": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "lighting": false,
+            "prim": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "setDepth": false,
+            "setEnv": false,
+            "setFresnel": false,
+            "setLighting": false,
+            "setPrim": false
+          },
+          "meshFilter": "",
+          "model": 7082236421726422351
+        },
+        "enabled": true,
+        "id": 1,
+        "name": "Model (Static)",
+        "uuid": 13648566495304028983
+      }
+    ],
+    "enabled": true,
+    "name": "owenpistol",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "propOverrides": {},
+    "proportionalScale": false,
+    "rot": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "scale": [
+      0.9999992847442627,
+      1.0,
+      0.9999991655349731
+    ],
+    "selectable": true,
+    "uuid": 807244187,
+    "uuidPrefab": 0,
+    "visMask": 1
+  },
+  "uuid": 3100810377,
+  "version": 2
+}

@@ -1,0 +1,32 @@
+{
+  "obj": {
+    "children": [],
+    "components": [],
+    "enabled": true,
+    "name": "globalObject",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "propOverrides": {},
+    "proportionalScale": false,
+    "rot": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "selectable": true,
+    "uuid": 243493894,
+    "uuidPrefab": 0,
+    "visMask": 1
+  },
+  "uuid": 412590441,
+  "version": 2
+}

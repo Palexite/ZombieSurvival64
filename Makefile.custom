@@ -3,7 +3,10 @@
 
 assets_conv += filesystem/data/maps.txt
 
+N64_CXXFLAGS += -IC:/gamedev/ZS64/jsonlib/include/single_include
+
 filesystem/data/maps.txt: assets/data/maps.txt
+
 	@mkdir -p $(dir $@)
 	cp "$<" "$@"
 

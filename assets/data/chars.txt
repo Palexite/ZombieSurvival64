@@ -2,19 +2,19 @@
 name = Andreas
 desc = Add description here
 previewasset = 
-gameasset = prefabs/andreas_game.prefab
+gameasset = prefabs/characters/andreas_game.pf
 ]
 
 [
 name = Thomas
 desc = Add description here
 previewasset = 
-gameasset = prefabs/thomas_game.prefab
+gameasset = prefabs/characters/andreas_game.pf
 ]
 
 [
 name = Carson
 desc = Add description here
 previewasset = 
-gameasset = prefabs/carson_game.prefab
+gameasset = prefabs/characters/andreas_game.pf
 ]

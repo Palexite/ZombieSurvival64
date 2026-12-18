@@ -1,0 +1,101 @@
+{
+  "obj": {
+    "children": [],
+    "components": [
+      {
+        "data": {
+          "layerIdx": 0,
+          "material": {
+            "depth": 0,
+            "env": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fresnel": 0,
+            "fresnelColor": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "lighting": false,
+            "prim": [
+              1.0,
+              1.0,
+              1.0,
+              0.0
+            ],
+            "setDepth": false,
+            "setEnv": false,
+            "setFresnel": false,
+            "setLighting": false,
+            "setPrim": false
+          },
+          "model": 11622819468159963775,
+          "previewAnimName": "<Default Pose>"
+        },
+        "enabled": true,
+        "id": 10,
+        "name": "Model (Animated)",
+        "uuid": 14461048119767450497
+      },
+      {
+        "data": {
+          "centerOffset": [
+            0.0,
+            0.6499999761581421,
+            0.0
+          ],
+          "collTypes": 255,
+          "floorMaxAngle": 0.785398006439209,
+          "floorSnapDistance": 0.30000001192092896,
+          "followFloor": true,
+          "gravity": 30.0,
+          "height": 1.2999999523162842,
+          "maxFallSpeed": 55.0,
+          "maxSlides": 2,
+          "radius": 0.25,
+          "readMask": 7,
+          "stepHeight": 0.25,
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "enabled": true,
+        "id": 12,
+        "name": "Character-Body",
+        "uuid": 14836498979156736443
+      }
+    ],
+    "enabled": true,
+    "name": "zombie",
+    "pos": [
+      -1.75,
+      0.0,
+      0.0
+    ],
+    "propOverrides": {},
+    "proportionalScale": false,
+    "rot": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "selectable": true,
+    "uuid": 2582518386,
+    "uuidPrefab": 0,
+    "visMask": 1
+  },
+  "uuid": 2463647290,
+  "version": 2
+}
