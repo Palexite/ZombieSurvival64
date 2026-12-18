@@ -19,7 +19,6 @@ namespace data::characters {
                     line.pop_back();
                 }
 
-                // Skip empty lines
                 if (line.empty()) {
                     continue;
                 }

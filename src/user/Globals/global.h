@@ -8,12 +8,15 @@
 #include "data/chars_def.h"
 #include "UI/Panel.h"
 
+#include "baseobject.h"
+
 namespace P64::User {
 extern uint8_t flags;
 // 1 = Human, 0 = Zombie
 extern uint8_t portTeam;
-extern uint8_t mapSelected;
-extern std::vector<std::unique_ptr<UI::Panel>> panels;
+extern data::maps::mapDef mapSelected;
+extern std::vector<UI::Panel*> panels;
 
-extern data::maps::mapDef MapsDefined[16];
+extern void addPanel(UI::Panel* panel);
+
 }

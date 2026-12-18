@@ -5,45 +5,69 @@
 #include "scene/sceneManager.h"
 #include "scene/components/charBody.h"
 #include "scene/components/camera.h"
-class Player {
+#include "scene/components/animModel.h"
+
+#include "interfaces/idamageable.h"
+#include "../character.h"
+
+#include "ui/healthbar.h"
+
+class Player : public Character, IDamageable {
     public:
-    int16_t Health = 100;
+    int16_t maxHealth = 100;
+    int16_t health = 100;
 
-    bool isDead = false;
-    bool isFrozen = false;
-    bool canMove = false;
+    bool dead = false;
 
 
-    float walkSpeed = 1.0f;
-    float acceleration = 10.0f;
+    float walkSpeed = 4.0f;
+    float acceleration = 16.0f;
+    float life = 0.0f;
+    float vBobScale = 0.05f;
+    float vBobSpeed = 1.0f;
+
+    // OBJECTS //
+
+    P64::Object* viewModel;
+
+    // UI ELEMENTS //
+    std::unique_ptr<UI::HealthBar> hpBar = nullptr;
+
     fm_vec3_t inputVelocity = fm_vec3_t({0, 0, 0});
     fm_vec3_t baseVelocity = fm_vec3_t({0, 0, 0});
     fm_vec3_t velocity = fm_vec3_t({0, 0, 0});
 
-    fm_vec3_t viewOffset = fm_vec3_t({0, 0, 0});
-    float life = 0.0f;
-    float vBobScale = 0.05f;
-    float vBobSpeed = 0.05f;
+    fm_vec3_t baseViewPosOffset = fm_vec3_t({0, 1.2, 0});
+    fm_vec3_t viewPosOffset = fm_vec3_t({0, 0, 0});
+    fm_quat_t viewAngleOffset = fm_quat_t{1, 0, 0, 0};
 
     int portId = 1;
 
-
-
-    P64::Object *gameObject = nullptr;
     P64::Comp::CharBody *charBody = nullptr;
     P64::Comp::Camera *camera = nullptr;
-    uint16_t gameObjectId = 0;
 
-    Player();
+    P64::Comp::AnimModel *playerModel = nullptr;
+
+
+
+    Player(int portId);
     virtual ~Player() = default;
-    virtual void kill(P64::Object obj, int weapon);
+    void kill(P64::Object obj, int16_t weapon) override;
 
     virtual void draw(float deltaTime);
     virtual void tickView(float deltaTime);
 
     virtual void updateInput(float deltaTime);
-    virtual void updateMovement(float deltaTime);
-    virtual void updateAnimation(float deltaTime);
-    virtual void update(float deltaTime);
 
+    void updateMovement(float deltaTime) override;
+    void updateAnimation(float deltaTime) override;
+
+    void update(float deltaTime) override;
+    void objectValidation() override;
+
+    
+    void onDamage(DamageInfo *dmgInfo) override;
+    uint16_t getHealth() override;
+    uint16_t getMaxHealth() override;
+    bool isDead() override;
 };

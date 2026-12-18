@@ -6,79 +6,54 @@ namespace data::maps {
 std::vector<maps::mapDef> mapsDefined{};
 
     void loadMaps() {
-
+        debugf("LOADING MAPS\n");
+        dir_t curEntry;
+        int result = dir_findfirst("rom:/data/maps", &curEntry);
         mapDef currentDef{};
-        
+        while(result == 0) {
+
+            if(curEntry.d_type == DT_REG) {
+
+                std::string path = "rom:/data/maps/";
+                path += curEntry.d_name;
 
 
-        std::string content = data::readtxt("rom:/data/maps.txt");
-        if (content.empty()) {
-            currentDef.name = "No maps found";
-           mapsDefined.push_back(currentDef);
-            return;
-        }
-        /*
-        size_t pos = 0;
-        while (pos < content.size()) {
-            size_t nextPos = content.find('\n', pos);
-            if (nextPos == std::string::npos) {
-                nextPos = content.size();
-            }
+                    nlohmann::json jsonObject = data::readJSON(path.c_str());
+                    if (jsonObject.is_object()) {
+                        mapDef mapDef = mapJSONToDef(jsonObject);
 
-            std::string line = content.substr(pos, nextPos - pos);
-            pos = nextPos + 1;
-        */
-            for( std::string line : data::getLinesFromString(content)) {
-            if (!line.empty() && line.back() == '\r') {
-                line.pop_back();
-            }
-
-            // Skip empty lines
-            if (line.empty()) {
-                continue;
-            }
-            
-
-            if(line.starts_with("[")) {
-                currentDef = {};
-            } else if(line.starts_with("]")) {
-
-                    mapsDefined.push_back(currentDef);
-
-            } else {
-                std::vector<std::string> property = string_ext::Sep(line, " = ");
-                if (property.size() < 2) {
-                    continue;
-                }
-            const std::string& key = property[0];
-            const std::string& value = property[1];
-
-                // variable checks
-                if(key == "name") {
-                    currentDef.name = value;
-                } else if(key == "desc") {
-                    currentDef.desc = value;
-                } else if(key =="icon") {
-                    currentDef.icon = value;
-                } else if(key == "creator") {
-                    currentDef.originCreator = value;
-                } else if(key == "importer") {
-                    currentDef.importer = value;
-                } else if(key == "difficulty") {
-                    currentDef.difficulty = std::stoi(value);
-                } else if(key == "size") {
-                    currentDef.size = std::stoi(value);
-                } else if(key == "category") {
-                    currentDef.category = value;
-                } else if(key == "date") {
-                    currentDef.date = value;
-                } else if(key == "scene") {
-                    currentDef.scene = std::stoi(value);
-                }
+                        mapsDefined.push_back(mapDef);
+                    } else if (!jsonObject.is_discarded()) {
+                        debugf("Item file must contain a JSON object: %s\n", path.c_str());
+                    } else {
+                        debugf("failed to read Item file at: %s", path.c_str());
+                    }
                 
-
             }
-            
+            result = dir_findnext("rom:/data/maps", &curEntry);
+        }
+
     }
+    void unloadMaps()
+    {
+        mapsDefined.clear();
+    }
+    mapDef mapJSONToDef(nlohmann::json json)
+    {
+
+        mapDef def{};
+
+        def.name = json.value("name", "unknown");
+        def.desc = json.value("desc", "????");
+        def.icon = json.value("icon", "tex/icons/maps/zs_abandonmall.sprite");
+        def.date = json.value("date", "the Big Bang");
+        def.difficulty = json.value<int>("difficulty", 1);
+        def.size = json.value<int>("size", 1);  
+        def.importer = json.value("importer", "unknown");
+        def.originCreator = json.value("creator", "unknown"); 
+        def.category = json.value("category", "normal"); 
+        def.scene = json.value("scene", 3);
+        
+        return def;
     }
 }

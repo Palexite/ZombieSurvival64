@@ -12,7 +12,6 @@ namespace UI {
     }
 
     void ColorPicker::draw(float deltaTime) {
-
     
     }
 }
