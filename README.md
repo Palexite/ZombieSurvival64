@@ -18,16 +18,18 @@ Copyrights go to William Moodhe, creator and founder of the actual Garry's Mod g
 ## N64 credits
 - Peter "Palexite" Panagopoulos - Lead Programmer, Artist
 - Johnny Moe - Level Designer
-- HailToDodongo - Engine founder, bug fixes
+- HailToDodongo - Engine founder, bug fixes, feature additions
 
-## The Game
+## The Game & History
 Garry's Mod Zombie Survival is a gamemode of teamwork. Humans have to defend up to 3 sigils from a swarm of zombies for 6 waves using the environment around them to their advantage.
 Every wave there is a break, where humans have a brief time to bring furniture, tear apart doors, and nail them to create their own improvised barricades.
 
 When you die, you turn into a zombie to take revenge against your teammates that failed you, potentially redeeming yourself after killing 3 to 4 people.
 
-The gamemode started development in november of 2006 and released early 2007. Millions of players stop by, thousands have helped develop, with hundreds still playing today.
-It often features player counts of 50-120 players in one server, creating one action-packed comeradic adventure.
+The gamemode started development in november of 2006, officially discontinued support by its creator in 2018. Millions of players stop by thousands have helped develop, with hundreds still playing today.
+It sometimes featured player counts of 50-120 players in one server, creating one action-packed comeradic adventure.
+
+The gamemode is still running today, with servers running around a hundred players in total.
 
 ## About
 One reason I am making this is because I had loved the Garry's Mod Zombie Survival community since 2021 and have always wished to have some kind of standalone creation in regard to it, even if it's not official.
@@ -59,6 +61,8 @@ Another reason is that I wanted a game I could play with my colleagues since we 
 
 - Save Data that follows N64 controller paks, allowing you to bring your skills, saved points, remort levels, and username to other people's consoles and compete against them for high scores.
 
+- Easy modding that allows the creation of items, zombie classes, player models, and maps without changing a single line of code.
+
 ## Specs
 - 64MB cartridge
 - 8MB of RAM (Requires memory expansion)
@@ -74,7 +78,6 @@ Another reason is that I wanted a game I could play with my colleagues since we 
 Rule of thumb is to not be an asshole with it or monetize it in unspecified ways according to the license without author permission. It's a short read, so please read it.
 
 - Cartridges of this game may be sold on Ebay. Estimated price is around 35 USD at the moment to cover manufacturing expense & tax (internal hardware and plastic shelling).
-This is a non-profit and will be adjusted to accomodate price fluctuation.
 
 - This project is an unofficial third-party title with no affiliation with Nintendo or FacePunch Studios. 
 
@@ -87,6 +90,6 @@ This is a non-profit and will be adjusted to accomodate price fluctuation.
 - AI can never be used for anything seen or felt, including but not limited to models, materials, sounds, music, map design, game-end programming, UI, voice acting.
 - AI is not used for ideas regarding anything seen or felt.
 
-That being said, this is how this project uses AI and how it will going forward. It also applies to contributions and third-party mods to said project. Feel free to question.
+That being said, this is how this project uses AI and how it will going forward. Third party mods and other external additions can do what they want at the moment.
 
 
