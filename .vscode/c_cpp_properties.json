@@ -4,8 +4,12 @@
             "name": "Win32",
             "includePath": [
                 "${workspaceFolder}/**",
-                "C:\\msys64\\pyrite64-sdk\\mips64-elf\\include**",
-                "C:\\msys64\\pyrite64-tmp\\libdragon\\include**"
+                "${workspaceFolder}/src",
+                "${workspaceFolder}/src/user",
+                "C:\\gamedev\\ZS64\\jsonlib\\include\\single_include\\**",
+                "C:\\msys64\\pyrite64-sdk\\mips64-elf\\include\\**",
+                "C:\\msys64\\pyrite64-tmp\\libdragon\\include\\**"
+
             ],
             "defines": [
                 "_DEBUG",
