@@ -19,6 +19,7 @@ Copyrights go to William Moodhe, creator and founder of the actual Garry's Mod g
 - Peter "Palexite" Panagopoulos - Lead Programmer, Artist
 - Johnny Moe - Level Designer
 - HailToDodongo - Engine founder, bug fixes, feature additions
+- Niels Lohmann - JSON Library
 
 ## The Game & History
 Garry's Mod Zombie Survival is a gamemode of teamwork. Humans have to defend up to 3 sigils from a swarm of zombies for 6 waves using the environment around them to their advantage.
