@@ -4,14 +4,13 @@
 #include "utility/splitscreen.h"
 #include "utility/eeprom.h"
 #include "utility/fonts.h"
+#include "globals/global.h"
 
 namespace UI {
-    CharSelectCorner::CharSelectCorner(int portId, P64::Object* previewCharacter) {
+    CharSelectCorner::CharSelectCorner(quadrant bounds, int portId, P64::Object* previewCharacter) : Panel(bounds){
       this->portId = portId;
       this->PreviewCharacter = previewCharacter;
 
-
-      this->bounds = splitscreen::calculateDimensions(portId, players::portCount);
       this->smallFontID = fonts::getFont(EEPROM_GAME::CurUserSettings.gameFont, 2, players::portCount);
       this->pData = &controllerpak::CachedPlayerData[portId];
 
@@ -25,8 +24,10 @@ namespace UI {
       this->charSelectPlate = new UI::SwitchPlate({64, 128, 0, 0},this->smallFontID, charOptions, NULL, this->bounds.w / 4);
           this->charSelectPlate->onSelect = [this](int selectedChar) {
             this->ChangeCharacter(selectedChar);
-              P64::SceneManager::load(data::maps::mapsDefined[P64::User::mapSelected].scene);
-              debugf("Loading scene %d\n", data::maps::mapsDefined[P64::User::mapSelected].scene);
+            Game::safeSceneChange(P64::User::mapSelected.scene);
+              //P64::SceneManager::load(data::maps::mapsDefined[P64::User::mapSelected].scene);
+              
+              //debugf("Loading scene %d\n", data::maps::mapsDefined[P64::User::mapSelected].scene);
           };
     }
 

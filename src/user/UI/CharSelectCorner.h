@@ -40,7 +40,7 @@ class CharSelectCorner : public UI::Panel{
 
     PlayerData* pData = nullptr;
 
-    CharSelectCorner(int portId, P64::Object* previewCharacter);
+    CharSelectCorner(quadrant bounds, int portId, P64::Object* previewCharacter);
       ~CharSelectCorner();
       void draw(float deltaTime) override;
       void update(float deltaTime) override;

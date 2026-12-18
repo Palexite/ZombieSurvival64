@@ -3,7 +3,7 @@
 #include "Globals/global.h"
 #include "Globals/players.h"
 #include "Globals/game.h"
-
+#include "globals/global.h"
 #include "utility/splitscreen.h"
 
 #include <utility>
@@ -17,6 +17,7 @@ namespace UI {
       
       uint16_t objId = P64::SceneManager::getCurrent().addObject("prefabs/PreviewCharacter.pf"_asset);
       deferredChars.push_back(objId);
+      
     }
 
     }
@@ -34,11 +35,12 @@ namespace UI {
                 splitscreen::calculateDimensions(this->currentPortCount, players::portCount),
                 this->placeholdCamera
             );
-            auto newChar = std::make_unique<CharSelectCorner>(this->currentPortCount, object);
+            //auto newChar = std::make_unique<CharSelectCorner>(quadrant{0, 0, scrW, scrH}, this->currentPortCount, object);
+            auto newChar = new CharSelectCorner(quadrant{0, 0, scrW, scrH}, this->currentPortCount, object);
             this->charSelectCorners.emplace_back(
-                newChar.get()
+                std::move(newChar)
             );
-            P64::User::panels.emplace_back(std::move(newChar));
+            P64::User::panels.emplace_back(newChar);
 
             this->deferredChars.erase(this->deferredChars.begin() + i);
             this->currentPortCount += 1;
@@ -49,7 +51,7 @@ namespace UI {
             prevChar.Update(deltaTime);
         }
 
-        for(UI::CharSelectCorner *corner : this->charSelectCorners) {
+        for(std::unique_ptr<UI::CharSelectCorner>& corner : this->charSelectCorners) {
             corner->update(deltaTime);
         }
     }

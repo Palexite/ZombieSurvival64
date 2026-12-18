@@ -131,7 +131,7 @@ void Popup::draw(float deltaTime) {
             float choiceX = this->x + (choiceSpace * i) + (choiceSpace / 2);
             float choiceY = this->y + this->h - 128;
 
-            debugf("Choice %d: X = %f, Y = %f\n", i, choiceX, choiceY);
+            //debugf("Choice %d: X = %f, Y = %f\n", i, choiceX, choiceY);
             color_t choiceColor = RGBA32(255, 255, 255, 255);
             choiceColor.r = std::clamp(bgColor.r + 50, 0, 255);
             choiceColor.g = std::clamp(bgColor.g + 50, 0, 255);

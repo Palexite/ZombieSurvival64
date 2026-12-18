@@ -6,9 +6,8 @@ SwitchPlate::SwitchPlate(
     uint16_t fontId, 
     const std::vector<std::string>& options,
     const std::function<void(int)>& onSelect,
-    float padding) {
+    float padding) : Panel(bounds) {
         
-    this->bounds = bounds;
     this->fontId = fontId;
     this->options = options;
     this->onSelect = onSelect;

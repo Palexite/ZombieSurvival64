@@ -34,11 +34,6 @@ namespace UI {
             progress = 1.0f;
         }
 
-        rdpq_textparms_t TEXT_INDICATOR{
-        .width = 320,
-        .align = ALIGN_CENTER,
-        .disable_aa_fix = false
-        };
 
         rdpq_blitparms_t bgParms{};
         bgParms.scale_x = bounds.w;
