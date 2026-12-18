@@ -33,6 +33,24 @@ namespace data {
     }
 
 
+    nlohmann::json readJSON(const char* dir) {
+        FILE* file = fopen(dir, "rb");
+        if (file == nullptr) {
+            debugf("Could not open JSON file: %s\n", dir);
+            return nlohmann::json(nlohmann::json::value_t::discarded);
+        }
+
+        nlohmann::json jsonObj = nlohmann::json::parse(file, nullptr, false);
+        fclose(file);
+
+        if (jsonObj.is_discarded()) {
+            debugf("%s could not be parsed as JSON.\n", dir);
+        }
+
+        return jsonObj;
+    }
+
+
     std::vector<std::string> getLinesFromString(std::string content) {
 
         std::vector<std::string> lines{};
@@ -53,6 +71,19 @@ namespace data {
         return lines;
 
     }
+     ///@brief For a map that has a key of uint16_t, and a value of a string, retrieve the key given a value.
+     /// takes O(N). Do not use in time sensitive scenarios.
+     /// @return The index associated with the given value, 65535 if it cannot find the value.
+        uint16_t getStringKeyFromMap(std::map<uint16_t, std::string> *m, const char* val) {
+
+            for (const auto& entry : *m) {
+                if (strcmp(entry.second.c_str(), val) == 0) {
+                    return entry.first;
+                }
+            }
+
+            return 65535;
+        }
 
     
 }
